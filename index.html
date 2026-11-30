@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>El enunciado y la oración | SÍNTESIS</title>
+
+<script>
+(function(){var t;try{t=localStorage.getItem('sint_tema')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})();
+function mjFail(){window.__mjFail=1;var b=document.getElementById('mj');if(b)b.hidden=false}
+MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},
+startup:{pageReady:function(){var b=document.getElementById('mj');if(b)b.hidden=true;return MathJax.startup.defaultPageReady()}}};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js" async onerror="mjFail()"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap">
+<style>
+:root{--bg:#FFF7EC;--sf:#fff;--tx:#2B2250;--mu:#6B6490;--bd:#EADFCB;--az:#5B5BF0;--azo:#3A33B8;--azc:#EEEDFF;--ve:#16A765;--vec:#E3F8EC;--am:#E8890C;--amc:#FFF1D6;--ro:#E5457A;--roc:#FFE6EF;--na:#FF8A3D;--nac:#FFEBDB;--nat:#8A3F00;--la:#A55CE8;--lac:#F5E9FF;--nv:#2A2275;--n1:#16A765;--n2:#E8890C;--n3:#E5457A}
+[data-theme=dark]{--bg:#1A1533;--sf:#262049;--tx:#F3EEFF;--mu:#B3A9DB;--bd:#3B3369;--az:#8F8FFF;--azo:#CFCFFF;--azc:#302A66;--ve:#4FD69A;--vec:#173A33;--am:#FFB84D;--amc:#3F2F14;--ro:#FF7AA5;--roc:#4A1D33;--na:#FFA566;--nac:#45291A;--nat:#FFC9A0;--la:#C792FF;--lac:#372358;--nv:#120E2B;--n1:#1E8A5B;--n2:#B8700A;--n3:#C03563}
+/* SKIN (slot: V-BASE / V-CHUBBY / V-ACADEMICO) */
+:root{--rc:28px;--rb:22px;--rt:18px;--ff:"Nunito","Quicksand","Varela Round","Segoe UI Rounded","Segoe UI",system-ui,sans-serif;--gap:20px}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 var(--ff)}
+h1,h2,h3,h4{margin:0 0 8px;line-height:1.2}p{margin:6px 0}a{color:var(--az)}
+.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
+:focus-visible{outline:2px solid var(--na);outline-offset:2px}
+button{font:inherit;cursor:pointer}
+#bar{position:sticky;top:0;z-index:50;background:var(--nv);color:#D6E4F5;padding-top:env(safe-area-inset-top)}
+.r1{display:flex;align-items:center;gap:10px;padding:8px 14px;flex-wrap:wrap}
+.lbl{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#9FB6D0}
+#modes{display:flex;gap:6px;flex-wrap:wrap}
+.mb{border:1.5px solid transparent;background:#0E3E70;color:#D6E4F5;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.mb.on{background:var(--ve);color:#fff}
+.tools{margin-left:auto;display:flex;gap:6px}
+.ib{background:#0E3E70;color:#D6E4F5;border:0;border-radius:8px;width:38px;height:38px;display:grid;place-items:center}
+#topnav{display:flex;gap:4px;overflow-x:auto;padding:0 10px 6px;white-space:nowrap}
+#topnav a{color:#B7C9DE;text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 10px;border-radius:6px}
+#topnav a.on{background:#0E3E70;color:#fff}
+#mj{display:flex;gap:8px;align-items:center;background:var(--nac);color:var(--nat);border-bottom:2px solid var(--na);padding:8px 14px;font-size:14px}
+#mj button{margin-left:auto;background:none;border:0;color:inherit}
+.layout{max-width:1180px;margin:0 auto;padding:0 16px}
+#toc{margin:12px 0}#toc summary{cursor:pointer;font-weight:700;color:var(--azo)}#toc ol,#toc ul{margin:6px 0;padding-left:18px;font-size:14px}#toc a{text-decoration:none;color:var(--mu)}#toc a.on{color:var(--az);font-weight:700}
+.portada{background:linear-gradient(135deg,var(--nv),var(--azo) 60%,var(--az));color:#fff;border-radius:var(--rc);padding:34px 28px;margin:16px 0 22px}
+.marca{font-weight:800;letter-spacing:.28em;font-size:15px}.grado{margin-top:14px;color:#BBD9F8;font-weight:600}
+.portada h1{font-size:clamp(26px,4.5vw,40px);margin:4px 0 8px}.sub{max-width:640px;color:#D6E4F5}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chip{display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:5px 12px;border-radius:20px;font-size:13px;font-weight:600}
+.linea{margin-top:12px;font-size:14px;color:#BBD9F8}.ids{margin-top:14px;font-size:11px;opacity:.7;word-break:break-all}
+.sec{margin-bottom:28px;scroll-margin-top:110px}.sec>h2{color:var(--azo);border-bottom:3px solid var(--az);padding-bottom:8px;margin-bottom:16px}
+.box{border-left:5px solid var(--az);background:var(--azc);border-radius:var(--rb);padding:12px 16px;margin:12px 0}
+.box h4{display:flex;gap:6px;align-items:center;font-size:14px}
+.b-t{background:var(--amc);border-color:var(--am)}.b-w{background:var(--nac);border:1.5px dashed var(--na);border-left-width:5px;color:var(--nat)}
+.b-e{background:var(--roc);border-color:var(--ro)}.b-ok{background:var(--vec);border-color:var(--ve)}.b-x{background:var(--lac);border-color:var(--la)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--bd);padding:6px 9px;text-align:left}th{background:var(--azc);color:var(--azo)}
+svg{max-width:100%;height:auto}
+.item{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rc);margin-bottom:18px;overflow:hidden;scroll-margin-top:110px}
+.item-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;color:#fff;background:var(--n1);font-weight:700}
+.item[data-nivel="2"] .item-h{background:var(--n2)}.item[data-nivel="3"] .item-h{background:var(--n3)}
+.nivel i{display:inline-block;width:5px;height:14px;border-radius:2px;background:rgba(255,255,255,.35);margin-right:2px;vertical-align:-2px}
+.item[data-nivel="1"] .nivel i:nth-child(1),.item[data-nivel="2"] .nivel i:nth-child(-n+2),.item[data-nivel="3"] .nivel i{background:#fff}
+.prob{margin-left:auto;display:flex;gap:5px;align-items:center;font-size:13px;border:1px solid rgba(255,255,255,.6);border-radius:20px;padding:2px 10px}
+.item-b{padding:14px 18px}.ancla{display:inline-block;background:var(--azc);color:var(--azo);border-radius:6px;padding:3px 10px;font-size:13px;font-weight:600;margin-bottom:8px}
+.tgrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.tg{display:inline-flex;align-items:center;gap:7px;background:var(--bg);color:var(--tx);border:1.5px solid var(--bd);border-radius:var(--rt);padding:8px 14px;font-size:14px;font-weight:600}
+.tg .chev{transition:transform .2s}.tg.open{background:var(--azc);border-color:var(--az);color:var(--azo)}.tg.open .chev{transform:rotate(90deg)}
+.tgp{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.tgp.open{grid-template-rows:1fr}
+.tgi{overflow:hidden;min-height:0;visibility:hidden;transition:visibility .25s}.tgp.open .tgi{visibility:visible}
+.tgp[data-p=exp] .tgi>div{background:var(--lac);border-left:4px solid var(--la)}.tgp[data-p=sol] .tgi>div{background:var(--bg);border-left:4px solid var(--az);counter-reset:p}
+.tgi>div{padding:12px 14px;margin-top:6px;border-radius:var(--rt);font-size:15px}
+.paso{border-left:3px solid var(--az);padding:4px 0 4px 14px;margin:10px 0;counter-increment:p}
+.paso:before{content:counter(p);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--az);color:var(--sf);font-size:12px;font-weight:700;margin-right:8px}
+.cheat{background:var(--nv);color:#E6EEF7;border-radius:var(--rc);padding:22px}.cheat h2{color:#fff;border:0}
+#minimap{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:40;background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:10px 8px;display:flex;flex-direction:column;gap:6px;max-height:70vh;overflow:auto}
+#minimap a{width:11px;height:11px;border-radius:50%;background:var(--bd)}#minimap a.seen{background:var(--az)}
+#mm-t{position:fixed;right:10px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:41;width:44px;height:44px;border-radius:50%;border:0;background:var(--az);color:var(--sf);display:grid;place-items:center}
+footer{padding:24px 0 30px;text-align:center;font-size:12px;color:var(--mu);word-break:break-all}
+dialog{border:0;border-radius:14px;padding:22px;max-width:420px;background:var(--sf);color:var(--tx)}dialog::backdrop{background:rgba(0,0,0,.55)}
+.dbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.dbtn>*{padding:10px 16px;border-radius:var(--rt);border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);font-weight:600;text-decoration:none}
+.dbtn .pri{background:var(--az);border-color:var(--az);color:var(--sf)}
+#tour{position:fixed;inset:0;z-index:100}#hl{position:fixed;border:2px solid var(--na);border-radius:10px;box-shadow:0 0 0 9999px rgba(0,0,0,.62);pointer-events:none;transition:all .25s}
+#tip{position:fixed;width:min(320px,calc(100vw - 20px));background:var(--sf);color:var(--tx);border-radius:12px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+#tip h3{font-size:16px}#tp{font-size:12px;color:var(--mu)}
+@media(min-width:1100px){.layout{display:grid;grid-template-columns:minmax(0,1fr) 230px;column-gap:24px;padding-right:44px}#toc{order:2;position:sticky;top:120px;align-self:start;max-height:80vh;overflow:auto}}
+@media(max-width:899px){#minimap{display:none}}
+@media(max-width:699px){.portada{padding:26px 18px}.tg{flex:1 1 100%}.item-b{padding:12px}
+#tip{left:10px;right:10px;width:auto;bottom:calc(10px + env(safe-area-inset-bottom))}}
+@media(pointer:coarse){.mb,.tg{min-height:44px}.ib{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.noprint,#minimap,#mm-t,dialog,#tour,#mj{display:none!important}body{background:#fff}.layout{display:block;padding:0}
+ .tgp{grid-template-rows:1fr!important}.tgi{overflow:visible!important;visibility:visible!important}.item,.box,.portada{break-inside:avoid}
+ #s-cheat{break-before:page}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.pp .tgrow,.pp .tgp{display:none!important}.pp .item-b{min-height:130px}@page{margin:14mm}}
+
+/* ===== SKIN V-CHUBBY: redondo, grueso, tipo sticker (mismos selectores y estructura que V-SHELL-BASE) ===== */
+body{font-size:17px;font-weight:600}h1,h2,h3,h4{font-weight:900;letter-spacing:-.01em}
+.ic{stroke-width:2.5}
+#bar{border-radius:0 0 22px 22px;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.mb{border-radius:999px;border-width:2px;padding:7px 16px;font-weight:800;box-shadow:0 3px 0 rgba(0,0,0,.28)}.mb.on{box-shadow:0 3px 0 rgba(0,0,0,.35)}
+.ib{border-radius:14px;box-shadow:0 3px 0 rgba(0,0,0,.28)}#topnav a{border-radius:999px}
+.portada{border-radius:32px;position:relative;overflow:hidden;box-shadow:0 6px 0 rgba(0,0,0,.2)}
+.portada:before,.portada:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.1);pointer-events:none}
+.portada:before{width:180px;height:180px;right:-40px;top:-60px}.portada:after{width:110px;height:110px;right:90px;bottom:-50px}
+.portada>*{position:relative}.marca{font-weight:900;letter-spacing:.2em}.chip{border-radius:999px;border-width:2px}
+.sec>h2{display:inline-block;background:var(--azc);border:2.5px solid var(--az);border-radius:999px;padding:6px 20px}
+.box{border-width:2.5px;border-style:solid;border-color:var(--az);box-shadow:0 4px 0 var(--az)}
+.b-t{border-color:var(--am);box-shadow:0 4px 0 var(--am)}.b-w{border-style:dashed;border-color:var(--na);box-shadow:0 4px 0 var(--na)}
+.b-e{border-color:var(--ro);box-shadow:0 4px 0 var(--ro)}.b-ok{border-color:var(--ve);box-shadow:0 4px 0 var(--ve)}.b-x{border-color:var(--la);box-shadow:0 4px 0 var(--la)}
+.item{border:2.5px solid var(--bd);box-shadow:0 5px 0 var(--bd)}.item-h{padding:12px 18px;font-size:17px}
+.nivel i{width:12px;height:12px;border-radius:50%;margin-right:3px;vertical-align:-1px}
+.prob{border-radius:999px;border-width:2px;font-weight:800}.ancla{border-radius:999px;padding:4px 14px}
+.tg{border-radius:999px;border-width:2.5px;font-weight:800;box-shadow:0 3px 0 var(--bd)}.tg.open{box-shadow:0 3px 0 var(--az)}
+.paso{border-left:0;padding-left:0}.paso:before{width:28px;height:28px;font-size:14px;font-weight:900;box-shadow:0 2px 0 var(--azo)}
+.tgi>div{border-radius:var(--rb)}
+.cheat{border-radius:28px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+#minimap{border-radius:999px;border-width:2.5px}#minimap a{width:13px;height:13px}#mm-t{box-shadow:0 4px 0 var(--azo)}
+dialog{border-radius:28px;border:3px solid var(--az);box-shadow:0 8px 0 var(--az)}.dbtn>*{border-radius:999px;border-width:2.5px}
+#tip{border-radius:22px;border:3px solid var(--na)}#hl{border-radius:18px}
+.dg .n{stroke-width:2.5}.dg rect{rx:14px}
+
+
+/* pop-ups: siempre ventana flotante centrada (también en móvil) */
+dialog{width:min(420px,calc(100vw - 32px))}
+.fbid{font-family:var(--fm,Consolas,monospace);font-size:14px;font-weight:700;background:var(--bg);color:var(--tx);border:2px dashed var(--az);border-radius:var(--rt);padding:10px 12px;margin:8px 0;word-break:break-all;user-select:all}
+#fb-s2 p strong{color:var(--az)}
+#d-fb{position:relative}.dclose{position:absolute;top:10px;right:10px;width:40px;height:40px;display:grid;place-items:center;border-radius:999px;border:2px solid var(--bd);background:var(--bg);color:var(--tx)}#d-fb h2{padding-right:44px}
+/* ===== SOPORTES: V-DIAGRAMAS (siempre) · V-MINIMAL (modo crisis) · V-ACADEMICO (impresión) ===== */
+/* V-DIAGRAMAS: todo SVG va dentro de <figure class="dg"> y usa SOLO estas clases (colores = variables, claro/oscuro automático) */
+figure.dg{margin:14px 0;text-align:center}.dg svg{width:100%;max-width:560px;height:auto;font-family:var(--ff);font-size:13px}
+.dg-cap{font-size:13px;color:var(--mu);margin-top:4px}
+.dg .n{fill:var(--azc);stroke:var(--az);stroke-width:1.75}.dg .n-ok{fill:var(--vec);stroke:var(--ve)}.dg .n-w{fill:var(--amc);stroke:var(--am)}
+.dg .n-e{fill:var(--roc);stroke:var(--ro)}.dg .n-x{fill:var(--lac);stroke:var(--la)}.dg .n-n{fill:var(--nac);stroke:var(--na)}
+.dg .t{fill:var(--tx)}.dg .t-m{fill:var(--mu);font-size:12px}.dg .t-b{font-weight:700}
+.dg .l{stroke:var(--mu);stroke-width:1.75;fill:none;marker-end:url(#dg-ar)}.dg .l-d{stroke-dasharray:5 4}
+.dg .ax{stroke:var(--mu);stroke-width:1.25;fill:none}.dg .gr{stroke:var(--bd);stroke-width:1;fill:none}.dg .cv{stroke:var(--az);stroke-width:2.5;fill:none}
+.dg-ar{fill:var(--mu)}
+/* V-MINIMAL: html[data-modo=crisis] (lo activa setMode) */
+html[data-modo=crisis]{--rc:4px;--rb:4px;--rt:4px}
+html[data-modo=crisis] body{font-size:15px;line-height:1.45}
+html[data-modo=crisis] *:not(#hl){box-shadow:none!important;transition:none!important}
+html[data-modo=crisis] .portada{background:var(--nv);padding:14px 16px;margin:8px 0 12px;border-radius:var(--rb)}
+html[data-modo=crisis] .portada:before,html[data-modo=crisis] .portada:after{display:none}
+html[data-modo=crisis] .portada h1{font-size:22px;margin:2px 0}
+html[data-modo=crisis] .portada .sub,html[data-modo=crisis] .chips,html[data-modo=crisis] .linea,html[data-modo=crisis] .ids,html[data-modo=crisis] .grado{display:none}
+html[data-modo=crisis] .sec{margin-bottom:16px}
+html[data-modo=crisis] .sec>h2{display:block;background:none;border:0;border-bottom:1px solid var(--az);border-radius:0;padding:0 0 4px;margin-bottom:8px;font-size:18px}
+html[data-modo=crisis] .item{margin-bottom:10px;border-width:1px}
+html[data-modo=crisis] .item-h{padding:6px 12px;font-size:14px}html[data-modo=crisis] .item-b{padding:10px 12px}
+html[data-modo=crisis] .box{background:transparent;padding:8px 12px;margin:8px 0;border-width:1px 1px 1px 3px}
+html[data-modo=crisis] .box.b-x{display:none}
+html[data-modo=crisis] .tg,html[data-modo=crisis] .mb,html[data-modo=crisis] .chip,html[data-modo=crisis] .prob,html[data-modo=crisis] .ancla{border-radius:6px}
+html[data-modo=crisis] .tg{padding:6px 10px;font-size:13px}
+html[data-modo=crisis] .dg .n,html[data-modo=crisis] .dg .n-ok,html[data-modo=crisis] .dg .n-w,html[data-modo=crisis] .dg .n-e,html[data-modo=crisis] .dg .n-x,html[data-modo=crisis] .dg .n-n{fill:none}
+/* V-ACADEMICO: solo @media print (denso, sobrio, serif, blanco y negro) */
+@media print{
+html[data-theme]{--ff:Georgia,"Times New Roman",serif;--rc:3px;--rb:3px;--rt:3px;--tx:#000;--mu:#333;--bd:#999;--azc:#EFEFEF}
+*{box-shadow:none!important}
+body{font-size:10.5pt;line-height:1.38;color:#000;font-weight:400}
+.portada{background:#fff;color:#000;border:1.5px solid #000;border-radius:0;padding:12px 16px;margin:0 0 12px}
+.portada:before,.portada:after{display:none}.portada *{color:#000!important}.chip{background:none;border:1px solid #555;border-radius:3px}
+.sec{margin-bottom:12px}.sec>h2{display:block;background:none;color:#000;border:0;border-bottom:1.5px solid #000;border-radius:0;padding:0 0 3px;font-size:14pt}
+.item{border:1px solid #666;margin-bottom:10px}.item-h{background:#fff!important;color:#000;border-bottom:1.5px solid #000;padding:5px 10px;font-size:11pt}.item-b{padding:8px 12px}
+.nivel i{background:#CCC}.item[data-nivel="1"] .nivel i:nth-child(1),.item[data-nivel="2"] .nivel i:nth-child(-n+2),.item[data-nivel="3"] .nivel i{background:#000}
+.prob{border:1px solid #555;color:#000;border-radius:3px}.ancla{background:#EFEFEF;color:#000;border-radius:3px}
+.box{background:#fff;border:1px solid #888;border-left:4px solid #000;color:#000;padding:6px 10px;margin:8px 0}
+th{background:#EEE;color:#000}.cheat{background:#fff;color:#000;border:1.5px solid #000;border-radius:0;padding:12px}.cheat h2{color:#000}
+.dg .n,.dg .n-ok,.dg .n-w,.dg .n-e,.dg .n-x,.dg .n-n{fill:#fff;stroke:#000}.dg .cv{stroke:#000}
+}
+
+.dom{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:14px;font-weight:800}
+.dom button{border:2px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:999px;padding:4px 12px;font-weight:800}
+.dom button.on[data-d="1"]{background:var(--roc);border-color:var(--ro)}.dom button.on[data-d="2"]{background:var(--amc);border-color:var(--am)}.dom button.on[data-d="3"]{background:var(--vec);border-color:var(--ve)}
+#minimap a[data-d="1"]{background:var(--ro)}#minimap a[data-d="2"]{background:var(--am)}#minimap a[data-d="3"]{background:var(--ve)}
+.try{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mu);font-weight:800;margin:8px 0 0}
+.rec{background:var(--azc);border:2.5px solid var(--az);border-radius:var(--rb);padding:12px 16px;margin:16px 0}.rec h4{display:flex;gap:6px;align-items:center}
+.rec ol{margin:6px 0;padding-left:20px}.rec li{margin:8px 0}.rec summary{cursor:pointer;color:var(--azo);font-weight:800}
+.resu label{display:block;font-weight:800;margin:10px 0 4px}.resu textarea{width:100%;font:inherit;background:var(--sf);color:var(--tx);border:2px solid var(--bd);border-radius:var(--rt);padding:8px}
+.fich{background:var(--sf);border:2.5px solid var(--bd);box-shadow:0 5px 0 var(--bd);border-radius:var(--rc);padding:14px 18px;margin:0 0 16px}
+.fich h3{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tag{font-size:12px;border-radius:999px;padding:2px 10px;background:var(--azc);color:var(--azo);border:2px solid var(--az);font-weight:900}
+.sec h3{margin-top:22px}.cheat table{color:#E6EEF7}.cheat td{border-color:#4A4290}
+@media print{.dom,.resu{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-lupa" viewBox="0 0 24 24"><circle fill="currentColor" fill-opacity=".18" cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+<symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h2M3 12h2M3 18h2"/></symbol>
+<symbol id="i-ojo" viewBox="0 0 24 24" fill="currentColor" fill-opacity=".18"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+<symbol id="i-bombilla" viewBox="0 0 24 24" fill="currentColor" fill-opacity=".18"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></symbol>
+<symbol id="i-alerta" viewBox="0 0 24 24" fill="currentColor" fill-opacity=".18"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18v.5"/></symbol>
+<symbol id="i-reloj" viewBox="0 0 24 24"><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-mapa" viewBox="0 0 24 24" fill="currentColor" fill-opacity=".18"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></symbol>
+<symbol id="i-sol" viewBox="0 0 24 24"><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+<symbol id="i-luna" viewBox="0 0 24 24" fill="currentColor" fill-opacity=".18"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></symbol>
+<symbol id="i-impresora" viewBox="0 0 24 24" fill="currentColor" fill-opacity=".18"><path d="M6 9V3h12v6M6 18H4a1 1 0 01-1-1v-6a2 2 0 012-2h14a2 2 0 012 2v6a1 1 0 01-1 1h-2"/><rect x="6" y="14" width="12" height="7"/></symbol>
+<symbol id="i-ayuda" viewBox="0 0 24 24"><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1-1.5 2M12 17v.5"/></symbol>
+<symbol id="i-objetivo" viewBox="0 0 24 24"><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="9"/><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="5"/><circle fill="currentColor" fill-opacity=".18" cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<marker id="dg-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-ar" d="M1 1L9 5L1 9z"/></marker></defs></svg>
+
+<div id="mj" role="status" hidden><svg class="ic"><use href="#i-alerta"/></svg><span>Se requiere acceso a internet para ver las fórmulas.</span><button aria-label="Cerrar aviso" onclick="this.parentNode.hidden=true"><svg class="ic"><use href="#i-cerrar"/></svg></button></div>
+
+<div id="bar" class="noprint">
+ <div class="r1"><span class="lbl"><svg class="ic"><use href="#i-reloj"/></svg>Modo de tiempo</span><div id="modes" role="group" aria-label="Modo de tiempo"></div>
+  <div class="tools">
+   <button class="ib" id="btn-help" title="Tutorial" aria-label="Tutorial"><svg class="ic"><use href="#i-ayuda"/></svg></button>
+   <button class="ib" id="btn-prac" title="Imprimir hoja de práctica" aria-label="Imprimir hoja de práctica"><svg class="ic"><use href="#i-lista"/></svg></button>
+   <button class="ib" id="btn-print" title="Imprimir guía" aria-label="Imprimir guía"><svg class="ic"><use href="#i-impresora"/></svg></button>
+   <button class="ib" id="btn-theme" aria-label="Cambiar tema"><svg class="ic"><use href="#i-luna"/></svg></button>
+  </div></div>
+ <nav id="topnav" aria-label="Secciones"></nav>
+</div>
+
+<div class="layout">
+<main>
+<header class="portada" id="portada">
+ <div class="marca">SÍNTESIS</div>
+ <div class="grado">7E</div>
+ <h1>El enunciado y la oración</h1>
+ <p class="sub">Enunciado, oración, sujeto, predicado y complementos del verbo, para tu examen de Español del miércoles 2 de diciembre.</p>
+ <div class="chips"><span class="chip"><svg class="ic"><use href="#i-lista"/></svg>Español</span><span class="chip"><svg class="ic"><use href="#i-lupa"/></svg>Evaluación mixta</span><span class="chip"><svg class="ic"><use href="#i-objetivo"/></svg>Examen: mié 2 de diciembre</span><span class="chip"><svg class="ic"><use href="#i-reloj"/></svg>2 días</span></div>
+ <div class="linea">10 ítems · 5 probables · unas 3 horas en modo Normal</div>
+ <div class="ids">7E_ESPAÑOL_7EESPANOLEXAMENT3_EXPLICACION-C20E40P15V25</div>
+</header>
+
+<section class="sec" id="s-leer" data-t="Lee esto primero" data-modos="normal,urgente,crisis"><h2>Lee esto primero</h2>
+<div class="box b-t"><h4><svg class="ic"><use href="#i-objetivo"/></svg>Lo más importante</h4>
+<p>1. Aprende a separar sujeto y predicado, y a reconocer CD, CI y CC con trucos de cambio.</p>
+<p>2. Tus 7 oraciones marcadas “examen” se resuelven en el Ítem 10.</p>
+<p data-modos="normal">3. Plan de 2 días: hoy fichas y concepto; mañana probables, maestros y cheatsheet; el miércoles solo repasa el cheatsheet.</p>
+<p data-modos="urgente">3. Plan de 1 día: tres bloques de 45 min con 10 min de descanso: fichas clave, ítems probables y cheatsheet.</p>
+<p data-modos="crisis">3. Orden en 12 h: cheatsheet, ítems probables en orden y repaso final del cheatsheet.</p>
+<p>4. No indicaste el tipo de examen, así que mezclé preguntas de todo tipo. Anotaste “análisis morfológico”, pero esas páginas no llegaron; pásalas y las agrego.</p></div></section>
+<section class="sec" id="s-80" data-t="El 20% clave" data-modos="normal,urgente,crisis"><h2>El 20% que genera el 80%</h2>
+<p>Si solo dominas esto, resuelves la mayor parte del examen.</p>
+<div class="tw"><table><tr><th>Regla esencial</th><th>Truco para el examen</th></tr>
+<tr><td>Con verbo es oración; sin verbo es frase.</td><td>Busca el verbo primero.</td></tr>
+<tr><td>Sujeto: concuerda con el verbo y no lleva preposición.</td><td>Cambia el número del verbo y mira qué cambia.</td></tr>
+<tr><td>Predicado: verbo + complementos.</td><td>Todo lo que no es sujeto.</td></tr>
+<tr><td>CD (complemento directo)</td><td>Se cambia por lo, la, los, las.</td></tr>
+<tr><td>CI (complemento indirecto)</td><td>Se cambia por le, les. Suele llevar a.</td></tr>
+<tr><td>CC (complemento circunstancial)</td><td>Responde dónde, cuándo, cómo, con quién, cuánto, por qué, para qué, de qué.</td></tr>
+<tr><td>Verbo copulativo (ser, estar, parecer)</td><td>Va con atributo, que concuerda con el sujeto.</td></tr></table></div>
+<div class="rec" data-modos="normal,urgente"><h4><svg class="ic"><use href="#i-lupa"/></svg>Recuerda sin mirar</h4><ol><li>¿Cómo sabes si un enunciado es oración?<details><summary>Ver respuesta</summary><p>Tiene verbo.</p></details></li><li>¿Con qué pronombres se cambia el CD?<details><summary>Ver respuesta</summary><p>Lo, la, los, las.</p></details></li><li>¿Un sujeto puede llevar preposición?<details><summary>Ver respuesta</summary><p>No. Si la lleva, es otro complemento.</p></details></li></ol></div></section>
+<section class="sec" id="s-fichas" data-t="Fichas" data-modos="normal,urgente,crisis"><h2>Fichas clave</h2>
+<div class="fich" data-modos="normal,urgente,crisis"><h3>Enunciado y oración<span class="tag">ESENCIAL</span></h3><p><strong>Definición:</strong> El enunciado es un mensaje completo. La oración es un enunciado con verbo, normalmente con sujeto y predicado.</p><p><strong>Analogía:</strong> Es como un mensaje de WhatsApp que se entiende solo, sin preguntar nada.</p><p><strong>Regla clave:</strong> Sí hay verbo: oración. No hay verbo: frase.</p><p><strong>Error común:</strong> Decir que ¡Muy bien! es una oración. No tiene verbo.</p><p class="ancla">Se domina con: Ítem 1</p></div>
+<div class="fich" data-modos="normal,urgente,crisis"><h3>Sujeto y predicado<span class="tag">ESENCIAL</span></h3><p><strong>Definición:</strong> El sujeto es un sintagma nominal que concuerda con el verbo. El predicado tiene como núcleo un verbo.</p><p><strong>Analogía:</strong> En un partido, el sujeto es quien juega y el predicado es lo que hace.</p><p><strong>Regla clave:</strong> Cambia el número del verbo; el sujeto cambia con él.</p><p><strong>Error común:</strong> Marcar A mi amigo como sujeto en A mi amigo le gustan los helados.</p><p class="ancla">Se domina con: Ítems 2, 4 y 5</p></div>
+<div class="fich" data-modos="normal,urgente,crisis"><h3>CD, CI y CC<span class="tag">ESENCIAL</span></h3><p><strong>Definición:</strong> Son los complementos del verbo: lo que recibe la acción, quién la recibe y las circunstancias.</p><p><strong>Analogía:</strong> En la tienda del colegio: lo que compras (CD), para quién (CI), dónde y cuándo (CC).</p><p><strong>Regla clave:</strong> CD: lo, la, los, las. CI: le, les. CC: pregunta dónde, cuándo, cómo...</p><p><strong>Error común:</strong> Creer que a + persona siempre es CI. En La profesora premió al alumno, es CD (lo premió).</p><p class="ancla">Se domina con: Ítems 6, 7, 8 y 10</p></div>
+<div class="fich" data-modos="normal"><h3>Sintagmas<span class="tag">PROBABLE</span></h3><p><strong>Definición:</strong> Un sintagma es una o varias palabras que cumplen una función. Su núcleo decide el tipo.</p><p><strong>Analogía:</strong> Es un equipo: el capitán (núcleo) manda y los demás lo acompañan.</p><p><strong>Regla clave:</strong> Nominal, adjetival, verbal, adverbial y preposicional.</p><p><strong>Error común:</strong> Llamar adjetival a despacio. Es un adverbio.</p><p class="ancla">Se domina con: Ítem 3</p></div>
+<div class="fich" data-modos="normal"><h3>Verbo copulativo y atributo<span class="tag">PROBABLE</span></h3><p><strong>Definición:</strong> Ser, estar y parecer se unen a un atributo que dice cómo es el sujeto.</p><p><strong>Analogía:</strong> Funciona como un signo igual: Juana = presidenta.</p><p><strong>Regla clave:</strong> El atributo concuerda con el sujeto en género y número.</p><p><strong>Error común:</strong> Tratar vacío como CD en El vaso estaba vacío.</p><p class="ancla">Se domina con: Ítem 9</p></div>
+<div class="fich" data-modos="normal,urgente"><h3>Datos que no se pueden olvidar<span class="tag">ESENCIAL</span></h3><p>Las 8 clases de CC con su pregunta:</p><div class="tw"><table><tr><th>Clase</th><th>Pregunta</th><th>Ejemplo</th></tr>
+<tr><td>Lugar</td><td>¿Dónde?</td><td>Estudian en Granada.</td></tr><tr><td>Tiempo</td><td>¿Cuándo?</td><td>Lo sabéis desde el lunes.</td></tr>
+<tr><td>Compañía</td><td>¿Con quién?</td><td>Sale con los amigos.</td></tr><tr><td>Modo</td><td>¿Cómo?</td><td>Conduce con prudencia.</td></tr>
+<tr><td>Materia</td><td>¿De qué?</td><td>Cubrió las puertas de barniz.</td></tr><tr><td>Causa</td><td>¿Por qué?</td><td>Trabajaban por necesidad.</td></tr>
+<tr><td>Finalidad</td><td>¿Para qué?</td><td>Ahorro para viajar.</td></tr><tr><td>Cantidad</td><td>¿Cuánto?</td><td>Estudia mucho.</td></tr></table></div></div>
+<div class="rec" data-modos="normal,urgente"><h4><svg class="ic"><use href="#i-lupa"/></svg>Recuerda sin mirar</h4><ol><li>¿Qué pregunta resuelve un CC de causa?<details><summary>Ver respuesta</summary><p>¿Por qué?</p></details></li><li>¿Qué tipo de sintagma es en su casa?<details><summary>Ver respuesta</summary><p>Preposicional.</p></details></li><li>¿Qué verbos son copulativos?<details><summary>Ver respuesta</summary><p>Ser, estar y parecer.</p></details></li></ol></div></section>
+<section class="sec" id="s-indice" data-t="Índice de ítems" data-modos="normal,urgente,crisis"><h2>Índice de ítems</h2><div class="tw"><table><tr><th>Ítem</th><th>Tema</th><th>Tipo</th><th>Nivel</th></tr><tr data-modos="normal"><td><a href="#p1">Ítem 1</a></td><td>Clases de enunciado</td><td>REFUERZO</td><td>1</td></tr><tr data-modos="normal"><td><a href="#p2">Ítem 2</a></td><td>Sujeto y predicado</td><td>REFUERZO</td><td>1</td></tr><tr data-modos="normal"><td><a href="#p3">Ítem 3</a></td><td>Tipos de sintagma</td><td>REFUERZO</td><td>1</td></tr><tr data-modos="normal,urgente,crisis"><td><a href="#p4">Ítem 4</a></td><td>Sujeto y sujeto omitido</td><td>PROBABLE</td><td>2</td></tr><tr data-modos="normal,urgente"><td><a href="#p5">Ítem 5</a></td><td>Sujeto o CD</td><td>REFUERZO</td><td>2</td></tr><tr data-modos="normal,urgente,crisis"><td><a href="#p6">Ítem 6</a></td><td>Complemento directo</td><td>MAESTRO y PROBABLE</td><td>2</td></tr><tr data-modos="normal,urgente,crisis"><td><a href="#p7">Ítem 7</a></td><td>Complemento indirecto</td><td>PROBABLE</td><td>2</td></tr><tr data-modos="normal,urgente,crisis"><td><a href="#p8">Ítem 8</a></td><td>Complementos circunstanciales</td><td>PROBABLE</td><td>2</td></tr><tr data-modos="normal,urgente"><td><a href="#p9">Ítem 9</a></td><td>Verbo copulativo y atributo</td><td>REFUERZO</td><td>2</td></tr><tr data-modos="normal,urgente,crisis"><td><a href="#p10">Ítem 10</a></td><td>Análisis completo de oraciones</td><td>MAESTRO y PROBABLE</td><td>3</td></tr></table></div></section>
+<section class="sec" id="s-concepto" data-t="Concepto" data-modos="normal,urgente"><h2>Concepto</h2>
+<div class="box" data-modos="normal,urgente"><h4><svg class="ic"><use href="#i-lista"/></svg>Glosario</h4><p><strong>Enunciado:</strong> mensaje completo con entonación propia. <strong>Oración:</strong> enunciado con verbo. <strong>Sintagma:</strong> grupo de palabras con una función. <strong>Núcleo:</strong> palabra principal del sintagma. <strong>Atributo:</strong> palabra que describe al sujeto con ser, estar o parecer.</p></div>
+<h3>A. El enunciado <span class="tag">ESENCIAL</span></h3>
+<p>Es una palabra o un grupo de palabras con un mensaje completo. Tiene entonación propia y termina en pausa larga: punto, ! o ?.</p>
+<p><strong>Analogía:</strong> un mensaje de WhatsApp que se entiende solo.</p><p><strong>Regla:</strong> con verbo es oración (Juan bebía agua); sin verbo es frase (¡Muy bien!).</p>
+<div class="tw"><table><tr><th>Clase</th><th>Para qué sirve</th><th>Ejemplo</th></tr>
+<tr><td>Enunciativo</td><td>Dar información (afirma o niega)</td><td>No viene tu padre.</td></tr><tr><td>Interrogativo</td><td>Preguntar (entre ¿ ?)</td><td>¿Qué hora es?</td></tr>
+<tr><td>Exclamativo</td><td>Sorpresa, miedo, alegría (entre ¡ !)</td><td>¡Qué miedo!</td></tr><tr><td>Desiderativo</td><td>Expresar un deseo</td><td>Ojalá lleguen pronto.</td></tr>
+<tr><td>Imperativo</td><td>Dar órdenes o consejos</td><td>Vete ya.</td></tr><tr><td>Dubitativo</td><td>Expresar duda</td><td>Quizás no fuera ella.</td></tr></table></div><figure class="dg" data-modos="normal"><svg viewBox="0 0 560 270" role="img" aria-label="Mapa de conceptos: enunciado, frase, oración, sujeto, predicado y complementos"><rect class="n " x="215" y="8" width="130" height="42" rx="14"/><text class="t t-b" x="280.0" y="26" text-anchor="middle">Enunciado</text><text class="t t-m" x="280.0" y="42" text-anchor="middle">peso medio</text><rect class="n n-w" x="40" y="80" width="110" height="42" rx="14"/><text class="t t-b" x="95.0" y="98" text-anchor="middle">Frase</text><text class="t t-m" x="95.0" y="114" text-anchor="middle">peso bajo</text><rect class="n " x="370" y="80" width="130" height="42" rx="14"/><text class="t t-b" x="435.0" y="98" text-anchor="middle">Oración</text><text class="t t-m" x="435.0" y="114" text-anchor="middle">peso alto</text><rect class="n " x="290" y="150" width="100" height="42" rx="14"/><text class="t t-b" x="340.0" y="168" text-anchor="middle">Sujeto</text><text class="t t-m" x="340.0" y="184" text-anchor="middle">peso alto</text><rect class="n n-n" x="440" y="150" width="110" height="42" rx="14"/><text class="t t-b" x="495.0" y="168" text-anchor="middle">Predicado</text><text class="t t-m" x="495.0" y="184" text-anchor="middle">peso alto</text><rect class="n n-ok" x="330" y="222" width="70" height="42" rx="14"/><text class="t t-b" x="365.0" y="240" text-anchor="middle">CD</text><text class="t t-m" x="365.0" y="256" text-anchor="middle">peso alto</text><rect class="n n-w" x="410" y="222" width="70" height="42" rx="14"/><text class="t t-b" x="445.0" y="240" text-anchor="middle">CI</text><text class="t t-m" x="445.0" y="256" text-anchor="middle">peso alto</text><rect class="n n-x" x="490" y="222" width="65" height="42" rx="14"/><text class="t t-b" x="522.5" y="240" text-anchor="middle">CC</text><text class="t t-m" x="522.5" y="256" text-anchor="middle">peso medio</text><path class="l" d="M280 50L95 80"/><path class="l" d="M280 50L435 80"/><path class="l" d="M435 122L340 150"/><path class="l" d="M435 122L495 150"/><path class="l" d="M495 192L365 222"/><path class="l" d="M495 192L445 222"/><path class="l" d="M495 192L522 222"/></svg><figcaption class="dg-cap">Mapa de 8 nodos. Frase: sin verbo. Oración: con verbo, sujeto + predicado. El predicado lleva los complementos.</figcaption></figure>
+<div class="box b-ok" data-modos="normal"><h4><svg class="ic"><use href="#i-check"/></svg>Correcto</h4>¿Cuántos hermanos tienes? Es interrogativo y lleva ¿ al inicio y ? al final.</div>
+<div class="box b-e" data-modos="normal"><h4><svg class="ic"><use href="#i-alerta"/></svg>Incorrecto</h4>Cuántos hermanos tienes? Falta el signo de apertura ¿. En español se abren y se cierran.</div>
+<div class="resu" data-modos="normal,urgente"><label for="r-a">Resume con tus palabras</label><textarea id="r-a" rows="3" placeholder="Escribe aquí en 2 o 3 frases."></textarea></div>
+<h3>B. Sujeto y predicado <span class="tag">ESENCIAL</span></h3>
+<p>La oración tiene sujeto y predicado. El sujeto tiene como núcleo un nombre o pronombre que concuerda con el verbo. El predicado tiene como núcleo un verbo.</p>
+<p><strong>Analogía:</strong> sujeto es quien juega; predicado es la jugada.</p>
+<p><strong>Regla:</strong> cambia el número o la persona del verbo. La palabra que también cambia es el núcleo del sujeto. El sujeto no lleva preposición. Si no aparece, es sujeto elíptico: lo dice la terminación del verbo (teníamos = nosotros).</p>
+<figure class="dg"><svg viewBox="0 0 379 112" role="img" aria-label="Análisis de Pedro retiró rápidamente el vehículo"><rect class="n " x="8" y="6" width="60" height="36" rx="12"/><text class="t t-b" x="38" y="29" text-anchor="middle">Pedro</text><text class="t t-m" x="38" y="60" text-anchor="middle">Nombre</text><rect class="n n-n" x="76" y="6" width="68" height="36" rx="12"/><text class="t t-b" x="110" y="29" text-anchor="middle">retiró</text><text class="t t-m" x="110" y="60" text-anchor="middle">Verbo</text><rect class="n n-x" x="152" y="6" width="106" height="36" rx="12"/><text class="t t-b" x="205" y="29" text-anchor="middle">rápidamente</text><text class="t t-m" x="205" y="60" text-anchor="middle">CC</text><rect class="n n-ok" x="266" y="6" width="106" height="36" rx="12"/><text class="t t-b" x="318" y="29" text-anchor="middle">el vehículo</text><text class="t t-m" x="318" y="60" text-anchor="middle">CD</text><path class="ax" d="M8 78H68"/><text class="t t-b" x="38" y="98" text-anchor="middle">Sujeto</text><path class="ax" d="M76 78H371"/><text class="t t-b" x="224" y="98" text-anchor="middle">Predicado</text></svg><figcaption class="dg-cap">Pedro retiró rápidamente el vehículo.</figcaption></figure>
+<div class="box b-ok" data-modos="normal"><h4><svg class="ic"><use href="#i-check"/></svg>Correcto</h4>A mi amigo le gustan los helados. El sujeto es los helados, porque concuerda con gustan.</div>
+<div class="box b-e" data-modos="normal"><h4><svg class="ic"><use href="#i-alerta"/></svg>Incorrecto</h4>Decir que A mi amigo es el sujeto. Lleva la preposición a, así que no puede serlo.</div>
+<div class="resu" data-modos="normal,urgente"><label for="r-b">Resume con tus palabras</label><textarea id="r-b" rows="3" placeholder="Escribe aquí en 2 o 3 frases."></textarea></div>
+<h3>C. Sintagmas y predicado <span class="tag">PROBABLE</span></h3>
+<p>El verbo del predicado puede ser pleno (con complementos) o copulativo (ser, estar, parecer, con atributo). El atributo concuerda con el sujeto.</p>
+<p><strong>Analogía:</strong> el verbo copulativo es un signo igual entre el sujeto y su atributo.</p>
+<div class="tw"><table><tr><th>Sintagma</th><th>Núcleo</th><th>Ejemplo</th></tr>
+<tr><td>Nominal</td><td>nombre o pronombre</td><td>La puerta de mi casa</td></tr><tr><td>Adjetival</td><td>adjetivo</td><td>lleno de orgullo</td></tr>
+<tr><td>Verbal</td><td>verbo</td><td>Teníamos cuatro bolsas</td></tr><tr><td>Adverbial</td><td>adverbio</td><td>antes del partido</td></tr>
+<tr><td>Preposicional</td><td>preposición + término</td><td>de mi casa</td></tr></table></div>
+<figure class="dg"><svg viewBox="0 0 266 112" role="img" aria-label="Análisis de El vaso estaba vacío"><rect class="n " x="8" y="6" width="75" height="36" rx="12"/><text class="t t-b" x="46" y="29" text-anchor="middle">El vaso</text><text class="t t-m" x="46" y="60" text-anchor="middle">Nombre</text><rect class="n n-n" x="91" y="6" width="86" height="36" rx="12"/><text class="t t-b" x="134" y="29" text-anchor="middle">estaba</text><text class="t t-m" x="134" y="60" text-anchor="middle">Copulativo</text><rect class="n n-e" x="185" y="6" width="73" height="36" rx="12"/><text class="t t-b" x="222" y="29" text-anchor="middle">vacío</text><text class="t t-m" x="222" y="60" text-anchor="middle">Atributo</text><path class="ax" d="M8 78H83"/><text class="t t-b" x="46" y="98" text-anchor="middle">Sujeto</text><path class="ax" d="M91 78H258"/><text class="t t-b" x="175" y="98" text-anchor="middle">Predicado</text></svg><figcaption class="dg-cap">El vaso estaba vacío.</figcaption></figure>
+<div class="box b-ok" data-modos="normal"><h4><svg class="ic"><use href="#i-check"/></svg>Correcto</h4>Ellas son felices. El atributo plural concuerda con el sujeto.</div>
+<div class="box b-e" data-modos="normal"><h4><svg class="ic"><use href="#i-alerta"/></svg>Incorrecto</h4>Ellas son feliz. El atributo no concuerda en número.</div>
+<div class="resu" data-modos="normal,urgente"><label for="r-c">Resume con tus palabras</label><textarea id="r-c" rows="3" placeholder="Escribe aquí en 2 o 3 frases."></textarea></div>
+<h3>D. Complementos del verbo <span class="tag">ESENCIAL</span></h3>
+<p><strong>CD:</strong> recibe directamente la acción. <strong>CI:</strong> es el destinatario y suele ser un sintagma preposicional con a. <strong>CC:</strong> dice lugar, tiempo, modo, cantidad, compañía, causa, finalidad o materia.</p>
+<p><strong>Analogía:</strong> un pedido: qué pides (CD), para quién (CI), dónde y cuándo (CC).</p>
+<figure class="dg"><svg viewBox="0 0 320 112" role="img" aria-label="Análisis de Pepa leyó la nota a su hija"><rect class="n " x="8" y="6" width="60" height="36" rx="12"/><text class="t t-b" x="38" y="29" text-anchor="middle">Pepa</text><text class="t t-m" x="38" y="60" text-anchor="middle">Nombre</text><rect class="n n-n" x="76" y="6" width="54" height="36" rx="12"/><text class="t t-b" x="103" y="29" text-anchor="middle">leyó</text><text class="t t-m" x="103" y="60" text-anchor="middle">Verbo</text><rect class="n n-ok" x="138" y="6" width="75" height="36" rx="12"/><text class="t t-b" x="176" y="29" text-anchor="middle">la nota</text><text class="t t-m" x="176" y="60" text-anchor="middle">CD</text><rect class="n n-w" x="222" y="6" width="90" height="36" rx="12"/><text class="t t-b" x="267" y="29" text-anchor="middle">a su hija</text><text class="t t-m" x="267" y="60" text-anchor="middle">CI</text><path class="ax" d="M8 78H68"/><text class="t t-b" x="38" y="98" text-anchor="middle">Sujeto</text><path class="ax" d="M76 78H312"/><text class="t t-b" x="194" y="98" text-anchor="middle">Predicado</text></svg><figcaption class="dg-cap">Pepa leyó la nota a su hija.</figcaption></figure>
+<div class="box b-ok" data-modos="normal"><h4><svg class="ic"><use href="#i-check"/></svg>Correcto</h4>Envió un regalo a su nieto: Le envió un regalo. Cambia por le, es CI.</div>
+<div class="box b-e" data-modos="normal"><h4><svg class="ic"><use href="#i-alerta"/></svg>Incorrecto</h4>Vi a Luis: Lo vi. Aunque lleva a, cambia por lo, así que es CD.</div>
+<div class="box b-x" data-modos="normal"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Opcional</h4>En Se cepilló el pelo, el se funciona como CI (a sí mismo). Solo si tu profesor lo pide.</div>
+<div class="resu" data-modos="normal,urgente"><label for="r-d">Resume con tus palabras</label><textarea id="r-d" rows="3" placeholder="Escribe aquí en 2 o 3 frases."></textarea></div>
+<div class="rec" data-modos="normal,urgente"><h4><svg class="ic"><use href="#i-lupa"/></svg>Recuerda sin mirar</h4><ol><li>¿Qué cambia si cambias el número del verbo?<details><summary>Ver respuesta</summary><p>El núcleo del sujeto.</p></details></li><li>¿Qué clase de CC es con prudencia?<details><summary>Ver respuesta</summary><p>Modo.</p></details></li><li>¿El atributo concuerda con qué?<details><summary>Ver respuesta</summary><p>Con el sujeto en género y número.</p></details></li></ol></div></section>
+<section class="sec" id="s-practica" data-t="Práctica" data-modos="normal,urgente,crisis"><h2>Ítems de práctica</h2><article class="item" id="p1" data-nivel="1" data-t="Ítem 1" data-modos="normal">
+<div class="item-h"><span>Ítem 1 · Clases de enunciado</span><span class="nivel" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></span><span class="prob">REFUERZO</span></div>
+<div class="item-b"><div class="ancla">Sin verbo es frase; con verbo es oración.</div><p>Clasifica cada enunciado como frase u oración y di su clase: a) ¡Qué miedo! b) Ojalá lleguen pronto. c) Coge ese autobús a las siete. d) ¿Cuántos hermanos tienes? e) Quizás no fuera ella.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Pensar que toda exclamación es oración. ¡Qué miedo! no tiene verbo.</div><p>Primero mira el verbo. Después mira la intención del hablante.</p></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Busca el verbo: a) no tiene; b), c), d) y e) sí.</div><div class="paso">Lee la intención: miedo, deseo, orden, pregunta y duda.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Frase, exclamativo. b) Oración, desiderativo. c) Oración, imperativo. d) Oración, interrogativo. e) Oración, dubitativo.</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Frase, exclamativo. b) Oración, desiderativo. c) Oración, imperativo. d) Oración, interrogativo. e) Oración, dubitativo.</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Sin verbo es frase; la clase depende de lo que quiere el hablante.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p2" data-nivel="1" data-t="Ítem 2" data-modos="normal">
+<div class="item-h"><span>Ítem 2 · Sujeto y predicado</span><span class="nivel" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></span><span class="prob">REFUERZO</span></div>
+<div class="item-b"><div class="ancla">Verbo = núcleo del predicado; concuerda con el núcleo del sujeto.</div><p>Separa sujeto y predicado y marca los núcleos: a) El parque de mi barrio se inundó. b) Todos mis primos vendrán a mi fiesta de cumpleaños.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Incluir el verbo dentro del sujeto o dejar fuera parte del predicado.</div><p>El predicado es todo lo que no es sujeto.</p></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Busca el verbo: inundó y vendrán. Son núcleos del predicado.</div><div class="paso">Pregunta ¿quién? al verbo: el parque y todos mis primos. Su núcleo es la palabra que concuerda: parque y primos.</div><div class="paso">Lo demás es predicado.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Sujeto: El parque de mi barrio (núcleo parque). Predicado: se inundó (núcleo inundó). b) Sujeto: Todos mis primos (núcleo primos). Predicado: vendrán a mi fiesta de cumpleaños (núcleo vendrán).</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Sujeto: El parque de mi barrio (núcleo parque). Predicado: se inundó (núcleo inundó). b) Sujeto: Todos mis primos (núcleo primos). Predicado: vendrán a mi fiesta de cumpleaños (núcleo vendrán).</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>El verbo es el núcleo del predicado y concuerda con el núcleo del sujeto.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p3" data-nivel="1" data-t="Ítem 3" data-modos="normal">
+<div class="item-h"><span>Ítem 3 · Tipos de sintagma</span><span class="nivel" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></span><span class="prob">REFUERZO</span></div>
+<div class="item-b"><div class="ancla">El núcleo decide el tipo de sintagma.</div><p>Di el tipo de sintagma: a) las granadas b) mucho c) despacio d) en su casa e) lleno de orgullo.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Ojo</h4>Si en tus apuntes escribiste adjetival para despacio, corrígelo: despacio es adverbio.</div><p>Mira la palabra principal y su clase.</p></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Encuentra el núcleo de cada uno.</div><div class="paso">Mira su clase: nombre, adverbio, preposición o adjetivo.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Nominal. b) Adverbial. c) Adverbial. d) Preposicional. e) Adjetival.</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Nominal. b) Adverbial. c) Adverbial. d) Preposicional. e) Adjetival.</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Un adverbio manda sintagmas adverbiales, no adjetivales.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p4" data-nivel="2" data-t="Ítem 4" data-modos="normal,urgente,crisis">
+<div class="item-h"><span>Ítem 4 · Sujeto y sujeto omitido</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>PROBABLE</span></div>
+<div class="item-b"><div class="ancla">El sujeto concuerda con el verbo y no lleva preposición.</div><p>Halla el sujeto: a) A mi amigo le gustan los helados. b) No teníamos hambre. c) Por la ventana entraba el frío.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><figure class="dg"><svg viewBox="0 0 310 74" role="img" aria-label="Análisis de Por la ventana entraba el frío"><rect class="n n-x" x="8" y="6" width="128" height="36" rx="12"/><text class="t t-b" x="72" y="29" text-anchor="middle">Por la ventana</text><text class="t t-m" x="72" y="60" text-anchor="middle">CC lugar</text><rect class="n n-n" x="144" y="6" width="75" height="36" rx="12"/><text class="t t-b" x="182" y="29" text-anchor="middle">entraba</text><text class="t t-m" x="182" y="60" text-anchor="middle">Verbo</text><rect class="n " x="228" y="6" width="75" height="36" rx="12"/><text class="t t-b" x="265" y="29" text-anchor="middle">el frío</text><text class="t t-m" x="265" y="60" text-anchor="middle">Sujeto</text></svg><figcaption class="dg-cap">El sujeto puede ir al final de la oración.</figcaption></figure><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Creer que el sujeto siempre va primero.</div></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Cambia el número del verbo: entraba pasa a entraban. Cambia el frío.</div><div class="paso">En a), gustan es plural: el sujeto es los helados. A mi amigo lleva a.</div><div class="paso">En b), teníamos es primera persona del plural: sujeto omitido.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Los helados. b) Nosotros o nosotras (omitido). c) El frío.</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Los helados. b) Nosotros o nosotras (omitido). c) El frío.</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Cambia el verbo y el sujeto cambia con él; puede ir al final o estar omitido.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p5" data-nivel="2" data-t="Ítem 5" data-modos="normal,urgente">
+<div class="item-h"><span>Ítem 5 · Sujeto o CD</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob">REFUERZO</span></div>
+<div class="item-b"><div class="ancla">Lo, la, los, las = CD. Concuerda con el verbo = sujeto.</div><p>¿Sujeto o CD? a) Por la ventana entraba el frío. b) Le compró un coche. c) Durante la travesía existiría un gran peligro. d) Llenó la botella de agua.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><p>Prueba dos cosas: ¿concuerda con el verbo? ¿Entra lo, la, los, las?</p><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Creer que lo que va después del verbo siempre es CD.</div></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">a) entraba concuerda con el frío: sujeto.</div><div class="paso">b) Lo compró: un coche es CD.</div><div class="paso">c) existiría concuerda con un gran peligro: sujeto.</div><div class="paso">d) La llenó: la botella de agua es CD.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Sujeto. b) CD. c) Sujeto. d) CD.</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Sujeto. b) CD. c) Sujeto. d) CD.</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Primero concordancia; si no concuerda, prueba el pronombre.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p6" data-nivel="2" data-t="Ítem 6" data-modos="normal,urgente,crisis">
+<div class="item-h"><span>Ítem 6 · Complemento directo</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>MAESTRO y PROBABLE</span></div>
+<div class="item-b"><div class="ancla">CD: se cambia por lo, la, los, las. Con persona lleva a.</div><p>Identifica el CD y cámbialo por un pronombre: a) La profesora premió al alumno. b) Lleva pantalones vaqueros. c) Mi primo compró el disco el lunes. d) La directora envió una notificación.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><figure class="dg"><svg viewBox="0 0 244 112" role="img" aria-label="Análisis de Pepa regó las flores"><rect class="n " x="8" y="6" width="60" height="36" rx="12"/><text class="t t-b" x="38" y="29" text-anchor="middle">Pepa</text><text class="t t-m" x="38" y="60" text-anchor="middle">Nombre</text><rect class="n n-n" x="76" y="6" width="54" height="36" rx="12"/><text class="t t-b" x="103" y="29" text-anchor="middle">regó</text><text class="t t-m" x="103" y="60" text-anchor="middle">Verbo</text><rect class="n n-ok" x="138" y="6" width="98" height="36" rx="12"/><text class="t t-b" x="187" y="29" text-anchor="middle">las flores</text><text class="t t-m" x="187" y="60" text-anchor="middle">CD</text><path class="ax" d="M8 78H68"/><text class="t t-b" x="38" y="98" text-anchor="middle">Sujeto</text><path class="ax" d="M76 78H236"/><text class="t t-b" x="156" y="98" text-anchor="middle">Predicado</text></svg><figcaption class="dg-cap">Pepa regó las flores. Las regó.</figcaption></figure><p>El CD recibe directamente la acción. Si es una persona, lleva a. Con persona masculina también se acepta le: Le premió.</p><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Confundir al alumno con CI. Se cambia por lo, así que es CD.</div><div class="box b-t"><h4><svg class="ic"><use href="#i-check"/></svg>Verificación</h4>Si el pronombre cambia el sentido o suena mal, no es CD.</div></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">a) La profesora lo premió: al alumno es CD.</div><div class="paso">b) Los lleva: pantalones vaqueros es CD.</div><div class="paso">c) Mi primo lo compró el lunes: el disco es CD y el lunes es CC de tiempo.</div><div class="paso">d) La directora la envió: una notificación es CD.</div><div class="paso">Comprueba: cada pronombre concuerda en género y número.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) al alumno (lo premió). b) pantalones vaqueros (los lleva). c) el disco (lo compró). d) una notificación (la envió).</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) al alumno (lo premió). b) pantalones vaqueros (los lleva). c) el disco (lo compró). d) una notificación (la envió).</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>El CD se reconoce porque lo, la, los o las lo sustituyen.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p7" data-nivel="2" data-t="Ítem 7" data-modos="normal,urgente,crisis">
+<div class="item-h"><span>Ítem 7 · Complemento indirecto</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>PROBABLE</span></div>
+<div class="item-b"><div class="ancla">CI: se cambia por le, les. Suele llevar a.</div><p>Halla el CI y añade le o les: a) El sol provocó quemaduras a los turistas. b) María envió un libro a su hermana. c) Reservé tres asientos a los niños. Escribe tu propia oración con regalar, CD y CI.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><figure class="dg"><svg viewBox="0 0 320 112" role="img" aria-label="Análisis de Pepa leyó la nota a su hija"><rect class="n " x="8" y="6" width="60" height="36" rx="12"/><text class="t t-b" x="38" y="29" text-anchor="middle">Pepa</text><text class="t t-m" x="38" y="60" text-anchor="middle">Nombre</text><rect class="n n-n" x="76" y="6" width="54" height="36" rx="12"/><text class="t t-b" x="103" y="29" text-anchor="middle">leyó</text><text class="t t-m" x="103" y="60" text-anchor="middle">Verbo</text><rect class="n n-ok" x="138" y="6" width="75" height="36" rx="12"/><text class="t t-b" x="176" y="29" text-anchor="middle">la nota</text><text class="t t-m" x="176" y="60" text-anchor="middle">CD</text><rect class="n n-w" x="222" y="6" width="90" height="36" rx="12"/><text class="t t-b" x="267" y="29" text-anchor="middle">a su hija</text><text class="t t-m" x="267" y="60" text-anchor="middle">CI</text><path class="ax" d="M8 78H68"/><text class="t t-b" x="38" y="98" text-anchor="middle">Sujeto</text><path class="ax" d="M76 78H312"/><text class="t t-b" x="194" y="98" text-anchor="middle">Predicado</text></svg><figcaption class="dg-cap">Pepa leyó la nota a su hija. Le leyó la nota.</figcaption></figure><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Llamar CI a todo lo que lleva a. Si cambia por lo o la, es CD.</div></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Pregunta ¿a quién? al verbo.</div><div class="paso">a) El sol les provocó quemaduras.</div><div class="paso">b) María le envió un libro.</div><div class="paso">c) Les reservé tres asientos.</div><div class="paso">Modelo propio: Mi tía le regaló un libro a mi prima (CD: un libro; CI: a mi prima).</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) a los turistas (les). b) a su hermana (le). c) a los niños (les).</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) a los turistas (les). b) a su hermana (le). c) a los niños (les).</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>El CI es el destinatario y se cambia por le o les; el CD se queda.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p8" data-nivel="2" data-t="Ítem 8" data-modos="normal,urgente,crisis">
+<div class="item-h"><span>Ítem 8 · Complementos circunstanciales</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>PROBABLE</span></div>
+<div class="item-b"><div class="ancla">CC: responde dónde, cuándo, cómo, con quién, cuánto, por qué, para qué.</div><p>Clasifica el CC subrayado: a) El eclipse tendrá lugar <u>el lunes por la tarde</u>. b) Juan celebró el cumpleaños <u>con sus amigos</u> en nuestra casa. c) Ayer no vino a clase <u>por una gripe</u>. d) Ahorraron mucho <u>para su jubilación</u>. e) Trabajo <u>cerca de tu casa</u>.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><figure class="dg"><svg viewBox="0 0 246 112" role="img" aria-label="Análisis de Manuel vendrá mañana"><rect class="n " x="8" y="6" width="68" height="36" rx="12"/><text class="t t-b" x="42" y="29" text-anchor="middle">Manuel</text><text class="t t-m" x="42" y="60" text-anchor="middle">Nombre</text><rect class="n n-n" x="84" y="6" width="68" height="36" rx="12"/><text class="t t-b" x="117" y="29" text-anchor="middle">vendrá</text><text class="t t-m" x="117" y="60" text-anchor="middle">Verbo</text><rect class="n n-x" x="159" y="6" width="80" height="36" rx="12"/><text class="t t-b" x="199" y="29" text-anchor="middle">mañana</text><text class="t t-m" x="199" y="60" text-anchor="middle">CC tiempo</text><path class="ax" d="M8 78H76"/><text class="t t-b" x="42" y="98" text-anchor="middle">Sujeto</text><path class="ax" d="M84 78H239"/><text class="t t-b" x="161" y="98" text-anchor="middle">Predicado</text></svg><figcaption class="dg-cap">Manuel vendrá mañana.</figcaption></figure><div class="tw"><table><tr><th>Clase</th><th>Pregunta</th><th>Ejemplo</th></tr>
+<tr><td>Lugar</td><td>¿Dónde?</td><td>Estudian en Granada.</td></tr><tr><td>Tiempo</td><td>¿Cuándo?</td><td>Lo sabéis desde el lunes.</td></tr>
+<tr><td>Compañía</td><td>¿Con quién?</td><td>Sale con los amigos.</td></tr><tr><td>Modo</td><td>¿Cómo?</td><td>Conduce con prudencia.</td></tr>
+<tr><td>Materia</td><td>¿De qué?</td><td>Cubrió las puertas de barniz.</td></tr><tr><td>Causa</td><td>¿Por qué?</td><td>Trabajaban por necesidad.</td></tr>
+<tr><td>Finalidad</td><td>¿Para qué?</td><td>Ahorro para viajar.</td></tr><tr><td>Cantidad</td><td>¿Cuánto?</td><td>Estudia mucho.</td></tr></table></div><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Llamar CD a la tarde en Pasaron la tarde en casa: se cambia por la, es CD.</div></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Formula la pregunta al verbo.</div><div class="paso">a) ¿Cuándo? El lunes por la tarde.</div><div class="paso">b) ¿Con quién? Con sus amigos (y en nuestra casa es lugar).</div><div class="paso">c) ¿Por qué? Por una gripe.</div><div class="paso">d) ¿Para qué? Para su jubilación.</div><div class="paso">e) ¿Dónde? Cerca de tu casa.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Tiempo. b) Compañía. c) Causa. d) Finalidad. e) Lugar.</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) Tiempo. b) Compañía. c) Causa. d) Finalidad. e) Lugar.</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Cada clase de CC responde a una pregunta distinta.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p9" data-nivel="2" data-t="Ítem 9" data-modos="normal,urgente">
+<div class="item-h"><span>Ítem 9 · Verbo copulativo y atributo</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob">REFUERZO</span></div>
+<div class="item-b"><div class="ancla">Ser, estar, parecer + atributo; concuerda con el sujeto.</div><p>Marca el verbo copulativo y el atributo: a) El vaso estaba vacío. b) Ese perro parece muy nervioso. c) Mi padre era de Sevilla. d) Ellas son felices.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><figure class="dg"><svg viewBox="0 0 321 112" role="img" aria-label="Análisis de Ese perro parece muy nervioso"><rect class="n " x="8" y="6" width="90" height="36" rx="12"/><text class="t t-b" x="53" y="29" text-anchor="middle">Ese perro</text><text class="t t-m" x="53" y="60" text-anchor="middle">Nombre</text><rect class="n n-n" x="106" y="6" width="86" height="36" rx="12"/><text class="t t-b" x="149" y="29" text-anchor="middle">parece</text><text class="t t-m" x="149" y="60" text-anchor="middle">Copulativo</text><rect class="n n-e" x="200" y="6" width="113" height="36" rx="12"/><text class="t t-b" x="257" y="29" text-anchor="middle">muy nervioso</text><text class="t t-m" x="257" y="60" text-anchor="middle">Atributo</text><path class="ax" d="M8 78H98"/><text class="t t-b" x="53" y="98" text-anchor="middle">Sujeto</text><path class="ax" d="M106 78H314"/><text class="t t-b" x="210" y="98" text-anchor="middle">Predicado</text></svg><figcaption class="dg-cap">El atributo dice cómo es el sujeto.</figcaption></figure><div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Error común</h4>Llamar CD al atributo. Con ser, estar o parecer no entra lo ni la.</div></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Busca ser, estar o parecer.</div><div class="paso">Lo que describe al sujeto es el atributo.</div><div class="paso">Comprueba concordancia: Ellas son felices.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) estaba, vacío (adjetivo). b) parece, muy nervioso. c) era, de Sevilla (nombre con preposición). d) son, felices.</div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>a) estaba, vacío (adjetivo). b) parece, muy nervioso. c) era, de Sevilla (nombre con preposición). d) son, felices.</div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Con ser, estar y parecer, el atributo describe al sujeto y concuerda con él.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article><article class="item" id="p10" data-nivel="3" data-t="Ítem 10" data-modos="normal,urgente,crisis">
+<div class="item-h"><span>Ítem 10 · Análisis completo de oraciones</span><span class="nivel" role="img" aria-label="Nivel 3 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>MAESTRO y PROBABLE</span></div>
+<div class="item-b"><div class="ancla">Plantilla: verbo, sujeto, CD, CI, CC.</div><p>Analiza las 7 oraciones que marcaste como examen: 1. La profesora premió al alumno. 2. La lluvia destrozó la cosecha. 3. Las prisas producen graves errores. 4. La directora envió una notificación. 5. Lleva manchados los zapatos. 6. Encontró a sus amigas muy cansadas. 7. Se cepilló el pelo despacio.</p>
+<p class="try"><svg class="ic"><use href="#i-reloj"/></svg>Inténtalo 60 segundos antes de abrir nada.</p>
+<div class="tgrow"><button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button><button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button></div>
+<div class="tgp" data-p="exp"><div class="tgi"><div><div class="box b-t"><h4><svg class="ic"><use href="#i-lista"/></svg>Plantilla de análisis</h4><p>1. Subraya el verbo. 2. Cambia su número para hallar el sujeto. 3. Prueba lo, la, los, las (CD). 4. Prueba le, les (CI). 5. Pregunta dónde, cuándo, cómo... (CC).</p></div><figure class="dg"><svg viewBox="0 0 310 112" role="img" aria-label="Análisis de Se cepilló el pelo despacio"><rect class="n n-w" x="8" y="6" width="37" height="36" rx="12"/><text class="t t-b" x="27" y="29" text-anchor="middle">Se</text><text class="t t-m" x="27" y="60" text-anchor="middle">CI</text><rect class="n n-n" x="53" y="6" width="75" height="36" rx="12"/><text class="t t-b" x="91" y="29" text-anchor="middle">cepilló</text><text class="t t-m" x="91" y="60" text-anchor="middle">Verbo</text><rect class="n n-ok" x="136" y="6" width="75" height="36" rx="12"/><text class="t t-b" x="174" y="29" text-anchor="middle">el pelo</text><text class="t t-m" x="174" y="60" text-anchor="middle">CD</text><rect class="n n-x" x="220" y="6" width="83" height="36" rx="12"/><text class="t t-b" x="261" y="29" text-anchor="middle">despacio</text><text class="t t-m" x="261" y="60" text-anchor="middle">CC modo</text><path class="ax" d="M8 78H302"/><text class="t t-b" x="155" y="98" text-anchor="middle">Predicado (sujeto omitido: él o ella)</text></svg><figcaption class="dg-cap">Se cepilló el pelo despacio.</figcaption></figure><div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Ojo</h4>En la 5, manchados describe a los zapatos. Si tu profesor lo analiza aparte, hazlo como él indique.</div></div></div></div>
+<div class="tgp" data-p="sol"><div class="tgi"><div><div class="paso">Encuentra el verbo en cada oración.</div><div class="paso">Halla el sujeto cambiando el número del verbo; en 5, 6 y 7 la terminación indica sujeto omitido.</div><div class="paso">Prueba lo, la, los, las: todos tienen CD.</div><div class="paso">Busca CI y CC: solo la 7 tiene CC (despacio).</div><div class="paso">Verificación: cada pronombre concuerda con su CD en género y número.</div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4><div class="tw"><table><tr><th>Oración</th><th>Sujeto</th><th>Complementos</th></tr><tr><td>1. La profesora premió al alumno.</td><td>La profesora</td><td>CD: al alumno (lo premió)</td></tr><tr><td>2. La lluvia destrozó la cosecha.</td><td>La lluvia</td><td>CD: la cosecha (la destrozó)</td></tr><tr><td>3. Las prisas producen graves errores.</td><td>Las prisas</td><td>CD: graves errores (los producen)</td></tr><tr><td>4. La directora envió una notificación.</td><td>La directora</td><td>CD: una notificación (la envió)</td></tr><tr><td>5. Lleva manchados los zapatos.</td><td>Omitido: él o ella</td><td>CD: manchados los zapatos (los lleva)</td></tr><tr><td>6. Encontró a sus amigas muy cansadas.</td><td>Omitido: él o ella</td><td>CD: a sus amigas muy cansadas (las encontró)</td></tr><tr><td>7. Se cepilló el pelo despacio.</td><td>Omitido: él o ella</td><td>CD: el pelo; CC modo: despacio; se funciona como CI</td></tr></table></div></div></div></div></div>
+<div class="tgp" data-p="res"><div class="tgi"><div><div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4><div class="tw"><table><tr><th>Oración</th><th>Sujeto</th><th>Complementos</th></tr><tr><td>1. La profesora premió al alumno.</td><td>La profesora</td><td>CD: al alumno (lo premió)</td></tr><tr><td>2. La lluvia destrozó la cosecha.</td><td>La lluvia</td><td>CD: la cosecha (la destrozó)</td></tr><tr><td>3. Las prisas producen graves errores.</td><td>Las prisas</td><td>CD: graves errores (los producen)</td></tr><tr><td>4. La directora envió una notificación.</td><td>La directora</td><td>CD: una notificación (la envió)</td></tr><tr><td>5. Lleva manchados los zapatos.</td><td>Omitido: él o ella</td><td>CD: manchados los zapatos (los lleva)</td></tr><tr><td>6. Encontró a sus amigas muy cansadas.</td><td>Omitido: él o ella</td><td>CD: a sus amigas muy cansadas (las encontró)</td></tr><tr><td>7. Se cepilló el pelo despacio.</td><td>Omitido: él o ella</td><td>CD: el pelo; CC modo: despacio; se funciona como CI</td></tr></table></div></div><div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Con la plantilla de 5 pasos, cualquier oración se analiza en orden.</div></div></div></div>
+<div class="dom" data-modos="normal,urgente" role="group" aria-label="Marca tu dominio"><span>Tu dominio:</span><button data-d="1">No lo sé</button><button data-d="2">Dudo</button><button data-d="3">Dominado</button></div>
+</div></article>
+<div class="rec" data-modos="normal,urgente"><h4><svg class="ic"><use href="#i-lupa"/></svg>Recuerda sin mirar</h4><ol><li>¿Qué prueba separa CD de CI?<details><summary>Ver respuesta</summary><p>Lo, la, los, las es CD; le, les es CI.</p></details></li><li>¿Cómo hallas el sujeto?<details><summary>Ver respuesta</summary><p>Cambia el número del verbo; el que cambia es el sujeto.</p></details></li><li>¿Cuál es el CC de Se cepilló el pelo despacio?<details><summary>Ver respuesta</summary><p>Despacio, de modo.</p></details></li></ol></div></section>
+<section class="sec" id="s-errores" data-t="Errores" data-modos="normal,urgente"><h2>Errores frecuentes</h2>
+<div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Sujeto con preposición</h4>El sujeto nunca lleva preposición. En A mi amigo le gustan los helados, el sujeto es los helados.</div>
+<div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>A + persona no siempre es CI</h4>Si se cambia por lo o la, es CD: premió al alumno, lo premió.</div>
+<div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Frase y oración</h4>Sin verbo es frase. ¡Muy bien! es frase.</div>
+<div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Despacio no es adjetivo</h4>Es un adverbio: sintagma adverbial y CC de modo.</div>
+<div class="box b-e"><h4><svg class="ic"><use href="#i-alerta"/></svg>Signos y concordancia</h4>Abre y cierra ¿ ? y ¡ !. El atributo concuerda con el sujeto en género y número.</div>
+<div class="rec" data-modos="normal,urgente"><h4><svg class="ic"><use href="#i-lupa"/></svg>Recuerda sin mirar</h4><ol><li>¿Despacio es adjetivo o adverbio?<details><summary>Ver respuesta</summary><p>Adverbio.</p></details></li><li>¿Qué signo falta en Cuántos hermanos tienes?<details><summary>Ver respuesta</summary><p>El de apertura ¿.</p></details></li><li>¿Con qué concuerda el atributo?<details><summary>Ver respuesta</summary><p>Con el sujeto.</p></details></li></ol></div></section>
+<section class="sec" id="s-cheat" data-t="Cheatsheet" data-modos="normal,urgente,crisis"><div class="cheat"><h2>Cheatsheet</h2>
+<p><strong>Enunciado:</strong> mensaje completo. Con verbo es oración; sin verbo es frase. Clases: enunciativo, interrogativo, exclamativo, desiderativo, imperativo, dubitativo.</p>
+<p><strong>Oración = sujeto + predicado.</strong> Sujeto: concuerda con el verbo, sin preposición, puede estar omitido. Predicado: verbo + complementos.</p>
+<div class="tw"><table><tr><th>Función</th><th>Truco</th></tr><tr><td>CD</td><td>lo, la, los, las</td></tr><tr><td>CI</td><td>le, les (suele llevar a)</td></tr><tr><td>CC</td><td>dónde, cuándo, cómo, con quién, cuánto, por qué, para qué, de qué</td></tr><tr><td>Atributo</td><td>con ser, estar, parecer; concuerda con el sujeto</td></tr></table></div>
+<p><strong>Plantilla:</strong> 1. verbo. 2. sujeto (cambia el número). 3. CD. 4. CI. 5. CC.</p>
+<div data-modos="normal,urgente"><h3>Clases de CC</h3><div class="tw"><table><tr><th>Clase</th><th>Pregunta</th><th>Ejemplo</th></tr>
+<tr><td>Lugar</td><td>¿Dónde?</td><td>Estudian en Granada.</td></tr><tr><td>Tiempo</td><td>¿Cuándo?</td><td>Lo sabéis desde el lunes.</td></tr>
+<tr><td>Compañía</td><td>¿Con quién?</td><td>Sale con los amigos.</td></tr><tr><td>Modo</td><td>¿Cómo?</td><td>Conduce con prudencia.</td></tr>
+<tr><td>Materia</td><td>¿De qué?</td><td>Cubrió las puertas de barniz.</td></tr><tr><td>Causa</td><td>¿Por qué?</td><td>Trabajaban por necesidad.</td></tr>
+<tr><td>Finalidad</td><td>¿Para qué?</td><td>Ahorro para viajar.</td></tr><tr><td>Cantidad</td><td>¿Cuánto?</td><td>Estudia mucho.</td></tr></table></div><h3>Sintagmas</h3><div class="tw"><table><tr><th>Sintagma</th><th>Núcleo</th><th>Ejemplo</th></tr>
+<tr><td>Nominal</td><td>nombre o pronombre</td><td>La puerta de mi casa</td></tr><tr><td>Adjetival</td><td>adjetivo</td><td>lleno de orgullo</td></tr>
+<tr><td>Verbal</td><td>verbo</td><td>Teníamos cuatro bolsas</td></tr><tr><td>Adverbial</td><td>adverbio</td><td>antes del partido</td></tr>
+<tr><td>Preposicional</td><td>preposición + término</td><td>de mi casa</td></tr></table></div></div></div></section>
+<footer id="fin"><div>SÍNTESIS · 7E_ESPAÑOL_7EESPANOLEXAMENT3_EXPLICACION-C20E40P15V25</div><div>7E_ESPAÑOL_7EESPANOLEXAMENT3_EXPLICACION-C20E40P15V25|T2D|E-LECTURA|V-SHELL-CHUBBY|N1.0</div></footer>
+</main>
+<aside id="toc" class="noprint"><details><summary>Índice</summary><ol></ol></details></aside>
+</div>
+
+<nav id="minimap" class="noprint" aria-label="Progreso"></nav>
+<button id="mm-t" class="noprint" aria-label="Mostrar u ocultar minimapa"><svg class="ic"><use href="#i-mapa"/></svg></button>
+
+<dialog id="d-tour"><h2>¿Quieres un recorrido rápido?</h2><p>Dura menos de un minuto y te muestra cómo usar esta guía.</p>
+ <div class="dbtn"><button class="pri" id="tour-si">Sí, mostrarme</button><button id="tour-no">No, gracias</button></div></dialog>
+<dialog id="d-fb" aria-labelledby="fb-h">
+ <button class="dclose" id="fb-x" aria-label="Cerrar" title="Cerrar"><svg class="ic"><use href="#i-cerrar"/></svg></button>
+ <div id="fb-s1"><h2 id="fb-h">¿Te sirvió esta guía?</h2><p>Tu opinión nos ayuda a mejorar tu experiencia. Toma menos de dos minutos.</p>
+  <div class="dbtn"><button class="pri" id="fb-yes">Sí, dar feedback</button><button id="fb-later">Más tarde</button></div></div>
+ <div id="fb-s2" hidden><h2>Un último paso</h2><p><strong>COPIA esto y pégalo en el formulario:</strong></p><div class="fbid" id="fb-id"></div>
+  <div class="dbtn"><button id="fb-copy">Copiar</button><a class="pri" id="fb-go" target="_blank" rel="noopener">Aquí</a><button id="fb-close2">Cerrar</button></div></div>
+ <div id="fb-s3" hidden><h2>Feedback</h2><p>De momento no está disponible esta función.</p>
+  <div class="dbtn"><button class="pri" id="fb-close">Cerrar</button></div></div>
+</dialog>
+<div id="tour" hidden><div id="hl"></div><div id="tip" role="dialog" aria-live="polite"><p id="tp"></p><h3 id="tt"></h3><p id="tx"></p>
+ <div class="dbtn"><button id="tb">Anterior</button><button class="pri" id="tn">Siguiente</button><button id="ts">Saltar</button></div></div></div>
+
+<script id="cfg" type="application/json">
+{"modos":[{"id":"normal","label":"Normal","niveles":[1,2,3]},{"id":"urgente","label":"Urgente","niveles":[1,2,3]},{"id":"crisis","label":"Crisis","niveles":[1,2,3]}],
+"modoInicial":"normal","tema":"El enunciado y la oración","recetaHumana":"7E_ESPAÑOL_7EESPANOLEXAMENT3_EXPLICACION-C20E40P15V25","recetaSistema":"7E_ESPAÑOL_7EESPANOLEXAMENT3_EXPLICACION-C20E40P15V25|T2D|E-LECTURA|V-SHELL-CHUBBY|N1.0",
+"formUrl":"https://docs.google.com/forms/d/e/1FAIpQLScVzmkX1ABdY4M0LXFxTPHqPn3zexnh9x2RgFeFijeXtqGMQg/viewform","fbSeg":45}
+</script>
+<script>
+(function(){
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
+var cfg=JSON.parse($('#cfg').textContent),M=cfg.modos,cur,seen={},root=document.documentElement;
+function sg(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){}}
+/* tema */
+var bt=$('#btn-theme');function paint(t){root.dataset.theme=t;$('use',bt).setAttribute('href',t==='dark'?'#i-sol':'#i-luna');bt.title=t==='dark'?'Modo claro':'Modo oscuro'}
+bt.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';paint(t);sg('sint_tema',t)};paint(root.dataset.theme);
+/* impresión: siempre en tema claro */
+var prev;function pre(){if(prev)return;prev=root.dataset.theme;root.dataset.theme='light'}function post(){if(prev){root.dataset.theme=prev;prev=null}document.body.classList.remove('pp')}
+addEventListener('beforeprint',pre);addEventListener('afterprint',post);matchMedia('print').addEventListener('change',function(e){e.matches?pre():post()});
+$('#btn-print').onclick=function(){print()};$('#btn-prac').onclick=function(){document.body.classList.add('pp');print()};
+/* modos de tiempo */
+M.forEach(function(m){var b=document.createElement('button');b.className='mb';b.dataset.m=m.id;b.textContent=m.label;b.onclick=function(){setMode(m.id)};$('#modes').appendChild(b)});
+function setMode(id){cur=M.filter(function(m){return m.id===id})[0]||M[0];root.dataset.modo=cur.id;
+ $$('.mb').forEach(function(b){b.classList.toggle('on',b.dataset.m===cur.id)});
+ $$('[data-nivel]').forEach(function(e){e.hidden=cur.niveles.indexOf(+e.dataset.nivel)<0});
+ $$('[data-modos]').forEach(function(e){e.hidden=e.dataset.modos.split(',').indexOf(cur.id)<0});build()}
+/* navegación: barra, índice y minimapa se generan del DOM */
+var io1,io2;
+function build(){var nav=$('#topnav'),ol=$('#toc ol'),mm=$('#minimap');nav.innerHTML=ol.innerHTML=mm.innerHTML='';
+ $$('.sec').forEach(function(s){if(s.hidden)return;var a=document.createElement('a');a.href='#'+s.id;a.textContent=s.dataset.t;nav.appendChild(a);
+  var li=document.createElement('li'),h='<a class="s" href="#'+s.id+'">'+s.dataset.t+'</a>',its=$$('.item',s).filter(function(i){return!i.hidden});
+  if(its.length)h+='<ul>'+its.map(function(i){return'<li><a href="#'+i.id+'">'+(i.dataset.t||i.id)+'</a></li>'}).join('')+'</ul>';li.innerHTML=h;ol.appendChild(li)});
+ $$('.item').forEach(function(i){if(i.hidden)return;var a=document.createElement('a');a.href='#'+i.id;a.title=i.dataset.t||i.id;if(seen[i.id])a.className='seen';mm.appendChild(a)});spy()}
+function spy(){[io1,io2].forEach(function(o){o&&o.disconnect()});
+ io1=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)$$('#topnav a,#toc a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-35% 0px -60% 0px'});
+ io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){seen[e.target.id]=1;var a=$('#minimap a[href="#'+e.target.id+'"]');a&&a.classList.add('seen')}})},{threshold:.4});
+ $$('.sec,.item').forEach(function(s){if(!s.hidden)(s.classList.contains('sec')?io1:io2).observe(s)})}
+$('#mm-t').onclick=function(){var m=$('#minimap');m.style.display=m.style.display==='none'?'':'none'};
+if(innerWidth>=1100)$('#toc details').open=true;
+/* toggles independientes */
+document.addEventListener('click',function(e){var b=e.target.closest('.tg');if(!b)return;var p=$('.tgp[data-p="'+b.dataset.tg+'"]',b.closest('.item')),o=p.classList.toggle('open');
+ b.classList.toggle('open',o);b.setAttribute('aria-expanded',o);$('.t',b).textContent=o?b.dataset.o:b.dataset.v;if(o&&window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([p])});
+/* aviso si MathJax no carga */
+var n=0,iv=setInterval(function(){if(window.MathJax&&MathJax.typesetPromise){clearInterval(iv);return}if(++n>=8||window.__mjFail||!navigator.onLine){$('#mj').hidden=false;clearInterval(iv)}},1000);
+addEventListener('offline',function(){$('#mj').hidden=false});
+/* tutorial con pantalla sombreada */
+var steps=[{s:'#modes',t:'Modo de tiempo',x:'Elige cuánto tiempo te queda. La guía muestra solo lo que conviene estudiar en ese tiempo.'},
+{s:'#topnav',t:'Secciones',x:'Salta a cualquier parte. La sección donde estás se resalta sola.'},
+{s:'#toc',t:'Índice',x:'Lista todas las secciones y cada ítem de práctica. Tócalo para saltar directo a donde quieras; lo que estás viendo se resalta.',o:1},
+{s:'.item .tgrow',t:'Tres botones por ítem',x:'Explicación, solución paso a paso y respuesta. Cada uno se abre por separado. Intenta resolverlo primero.'},
+{s:'#minimap',t:'Tu progreso',x:'Un punto por ítem. Se pinta cuando lo ves.'},
+{s:'#btn-theme',t:'Modo claro u oscuro',x:'Cámbialo cuando quieras.'},
+{s:'#btn-print',t:'Imprimir',x:'Imprime la guía conservando el formato.'}],act=[],ti=-1;
+function tour(){act=steps.filter(function(s){var e=$(s.s);return e&&e.getClientRects().length&&!e.closest('[hidden]')});if(!act.length)return;ti=0;$('#tour').hidden=false;go()}
+function go(){if(act[ti].o)$('#toc details').open=true;$(act[ti].s).scrollIntoView({block:'center'});place()}
+function place(){if(ti<0)return;var s=act[ti],r=$(s.s).getBoundingClientRect(),p=6,t=$('#tip');
+ $('#hl').style.cssText='top:'+(r.top-p)+'px;left:'+(r.left-p)+'px;width:'+(r.width+2*p)+'px;height:'+(r.height+2*p)+'px';
+ $('#tt').textContent=s.t;$('#tx').textContent=s.x;$('#tp').textContent=(ti+1)+' de '+act.length;$('#tn').textContent=ti===act.length-1?'Listo':'Siguiente';$('#tb').hidden=ti===0;
+ if(innerWidth<700)t.style.top=t.style.left='';else{var dn=r.bottom+p+t.offsetHeight+14<innerHeight;t.style.top=(dn?r.bottom+p+10:Math.max(8,r.top-p-10-t.offsetHeight))+'px';t.style.left=Math.min(Math.max(8,r.left),innerWidth-t.offsetWidth-8)+'px'}}
+function end(){ti=-1;$('#tour').hidden=true}
+function nx(d){if(ti+d>=act.length)return end();if(ti+d<0)return;ti+=d;go()}
+$('#tn').onclick=function(){nx(1)};$('#tb').onclick=function(){nx(-1)};$('#ts').onclick=end;$('#btn-help').onclick=tour;
+addEventListener('resize',place);addEventListener('scroll',place,true);
+addEventListener('keydown',function(e){if(ti<0)return;if(e.key==='Escape')end();if(e.key==='ArrowRight')nx(1);if(e.key==='ArrowLeft')nx(-1)});
+var dt=$('#d-tour');$('#tour-si').onclick=function(){dt.close();tour()};$('#tour-no').onclick=function(){dt.close()};
+/* feedback: al llegar al final del scroll, con al menos fbSeg segundos dentro de la guía. Siempre aparece; si no hay formUrl muestra "no disponible" */
+var t0=Date.now(),fbDone=0,atEnd=0,fbT,df=$('#d-fb');
+function fbOk(){return !!cfg.formUrl&&cfg.formUrl.indexOf('{{')<0}
+function fbShow(n){['1','2','3'].forEach(function(i){$('#fb-s'+i).hidden=i!==String(n)})}
+function fb(){clearTimeout(fbT);if(fbDone||!atEnd)return;
+ var w=cfg.fbSeg*1000-(Date.now()-t0);if(w>0){fbT=setTimeout(fb,w);return}
+ if(ti>=0||dt.open||df.open){fbT=setTimeout(fb,3000);return}
+ fbDone=1;fbShow(1);df.showModal()}
+$('#fb-yes').onclick=function(){if(fbOk()){$('#fb-id').textContent=cfg.recetaSistema;$('#fb-go').href=cfg.formUrl;fbShow(2)}else fbShow(3)};
+$('#fb-later').onclick=$('#fb-close').onclick=$('#fb-close2').onclick=$('#fb-x').onclick=function(){df.close()};
+$('#fb-go').addEventListener('click',function(){setTimeout(function(){df.close()},200)});
+df.addEventListener('click',function(e){var r=df.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)df.close()});
+$('#fb-copy').onclick=function(){var b=this,x=cfg.recetaSistema;
+ function ok(){b.textContent='Copiado'}
+ function sel(){var r=document.createRange();r.selectNodeContents($('#fb-id'));var g=getSelection();g.removeAllRanges();g.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}
+ try{navigator.clipboard.writeText(x).then(ok,sel)}catch(e){sel()}};
+new IntersectionObserver(function(es){atEnd=es[0].isIntersecting?1:0;if(atEnd)fb()}).observe($('#fin'));
+/* inicio: el recorrido se ofrece SIEMPRE al abrir la guía */
+setMode(cfg.modoInicial);setTimeout(function(){if(!dt.open&&ti<0)dt.showModal()},700);
+})();
+</script>
+<script>
+(function(){var st={},d=document;
+d.addEventListener('click',function(e){var b=e.target.closest('.dom button');if(!b)return;var it=b.closest('.item');st[it.id]=b.dataset.d;
+[].forEach.call(it.querySelectorAll('.dom button'),function(x){x.classList.toggle('on',x===b)});mm()});
+function mm(){[].forEach.call(d.querySelectorAll('#minimap a'),function(a){var id=a.getAttribute('href').slice(1);if(st[id])a.dataset.d=st[id];else a.removeAttribute('data-d')})}
+new MutationObserver(mm).observe(d.getElementById('minimap'),{childList:true});
+addEventListener('beforeprint',function(){[].forEach.call(d.querySelectorAll('.rec details'),function(x){x.open=true})});})();
+</script>
+</body>
+</html>
